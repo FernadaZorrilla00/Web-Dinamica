@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/css-bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/banner.css">
+  <link rel="icon" href="../img/hr-logo-monogram-emblem-style-with-crown-shape-design-template-free-vector.jpg">
+  <title>Contacto</title>
+</head>
+
+<body>
+  <header>
+    <nav class="ewk_navbar navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html">HR Catering</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../pages/acerca-de-nosotros.html">Conócenos</a></li>
+            <li class="nav-item"><a class="nav-link" href="../pages/servicios.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="../pages/testimonios.html">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link active" href="../pages/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <form id="contactoForm" class="form-contiza">
+    <h4><b><i>Cotiza tu Evento</i></b></h4>
+
+    <div class="mb-3">
+      <label class="form-label">Nombre</label>
+      <input type="text" class="form-control" id="nombre" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Apellido</label>
+      <input type="text" class="form-control" id="apellido" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Teléfono</label>
+      <input type="tel" class="form-control" id="telefono" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" id="email" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Tipo de evento</label>
+      <select id="evento" class="form-select" required>
+        <option value="">Seleccionar...</option>
+        <option value="Fiesta de 15">Fiesta de 15</option>
+        <option value="Casamiento">Casamiento</option>
+        <option value="Cumpleaños">Cumpleaños</option>
+        <option value="Agasajo">Agasajo</option>
+        <option value="Aniversario">Aniversario</option>
+        <option value="Fiesta de fin de año">Fiesta de fin de año</option>
+        <option value="Empresas">Fin de año para empresas</option>
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Fecha del evento</label>
+      <input type="date" class="form-control" id="fecha" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Cantidad de invitados</label>
+      <input type="number" class="form-control" id="cantidad" min="1" required>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mensaje</label>
+      <textarea class="form-control" id="mensaje" rows="3" required></textarea>
+    </div>
+
+    <button type="submit" class="btn-btn-primary">Enviar</button>
+    <p id="estado"></p>
+  </form>
+
+  <footer class="footer-distributed">
+    <div class="footer-left">
+      <h3>Catering <span>Hermanos Reyna</span></h3>
+    </div>
+
+    <div class="footer-center">
+      <p><strong>Dirección:</strong> Los Patos 334, Concepción, Tucumán</p>
+      <p><strong>Teléfono:</strong> +54 9 3865 556688</p>
+      <p><strong>Instagram:</strong> HR.Catering.ok</p>
+    </div>
+  </footer>
+
+  <script src="../js/js-bootstrap/bootstrap.min.js"></script>
+  <script src="../js/contacto.js"></script>
+</body>
+</html>

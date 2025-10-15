@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimonios | HR Catering</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/css-bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="icon" href="../img/hr-logo-monogram-emblem-style-with-crown-shape-design-template-free-vector.jpg" />
+</head>
+
+<body>
+  <!-- 🔹 NAVBAR -->
+  <header>
+    <nav class="ewk_navbar navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html">HR Catering</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../pages/acerca-de-nosotros.html">Conócenos</a></li>
+            <li class="nav-item"><a class="nav-link" href="../pages/servicios.html">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link active" href="../pages/testimonios.html">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link" href="../pages/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 🔹 SECCIÓN DE TESTIMONIOS -->
+  <main class="container py-5">
+    <h1 class="text-center mb-4">Testimonios de nuestros clientes</h1>
+    <div id="testimonios" class="row g-4 justify-content-center mb-5"></div>
+
+    <!-- 📝 Formulario para agregar testimonio -->
+    <section class="card p-4 shadow-sm">
+      <h4 class="text-center mb-3">Escribe tu experiencia</h4>
+      <form id="formTestimonio">
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre</label>
+          <input type="text" id="nombre" class="form-control" placeholder="Tu nombre" required>
+        </div>
+        <div class="mb-3">
+          <label for="imagen" class="form-label">Foto (URL o dejá vacío)</label>
+          <input type="url" id="imagen" class="form-control" placeholder="tu-foto.jpg">
+        </div>
+        <div class="mb-3">
+          <label for="texto" class="form-label">Tu testimonio</label>
+          <textarea id="texto" class="form-control" rows="3" placeholder="Contanos tu experiencia..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Enviar testimonio</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 🔹 FOOTER -->
+  <footer class="text-center py-3 bg-dark text-light">
+    <p>© 2025 HR Catering - Todos los derechos reservados.</p>
+  </footer>
+
+<script src="../js/js-bootstrap/bootstrap.bundle.min.js"></script>
+<script src="../js/testimonios.js"></script>
+
+</body>
+</html>
+
+
